@@ -1,0 +1,11 @@
+gene,uniprot,chembl_id,pref_name
+NFE2L2,Q16236,CHEMBL1075094,Nuclear factor erythroid 2-related factor 2
+GLS,O94925,CHEMBL2146302,"Glutaminase kidney isoform, mitochondrial"
+NQO1,P15559,CHEMBL3623,NAD(P)H dehydrogenase [quinone] 1
+AKT1,P31749,CHEMBL4282,RAC-alpha serine/threonine-protein kinase
+MTOR,P42345,CHEMBL2842,Serine/threonine-protein kinase mTOR
+PRKAA1,Q13131,CHEMBL4045,5'-AMP-activated protein kinase catalytic subunit alpha-1
+HMGCR,P04035,CHEMBL402,3-hydroxy-3-methylglutaryl-coenzyme A reductase
+PTGS2,P35354,CHEMBL230,Prostaglandin G/H synthase 2
+ATG7,O95352,CHEMBL2321621,Ubiquitin-like modifier-activating enzyme ATG7
+ATG5,Q9H1Y0,,Autophagy protein 5（ChEMBL 无对应 drug target 条目，留空）

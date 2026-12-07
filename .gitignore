@@ -1,0 +1,23 @@
+# --- Large expression matrices: regenerated from GDC raw counts by scripts 00a/00b; not committed ---
+data/counts.csv
+data/counts_symbol.csv
+data/expression_symbol.csv
+
+# --- Backups produced during curation ---
+**/*.bak
+**/*.bak_pre_*
+**/bak_pre_refill/
+**/bak_pre_refill_s2/
+
+# --- Receptor PDB structures: retrieved from RCSB PDB by 06_fetch_receptor_structures.py; fetch by accession ---
+data/structures/*.pdb
+
+# --- Docking pose outputs (regenerable); keep the summary CSV under results/ ---
+results/docking/poses/
+results/docking/**/*.pdbqt
+
+# --- Python / OS noise ---
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

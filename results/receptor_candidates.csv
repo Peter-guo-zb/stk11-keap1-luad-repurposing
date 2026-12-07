@@ -1,0 +1,156 @@
+target,pdb,entity,method,resolution,organism,description,ligand_count,ligands,deposited,has_ligand
+AKT1,2UVM,1,X-RAY DIFFRACTION,1.94,Homo sapiens,RAC-ALPHA SERINE/THREONINE-PROTEIN KINASE,2,GVF;NA,2007-03-12T00:00:00.000+00:00,True
+AKT1,3CQW,1,X-RAY DIFFRACTION,2.0,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,MN,2008-04-03T00:00:00.000+00:00,True
+AKT1,3MVH,1,X-RAY DIFFRACTION,2.01,Homo sapiens,v-akt murine thymoma viral oncogene homolog 1 (AKT1),1,MN,2010-05-04T00:00:00.000+00:00,True
+AKT1,6HHG,1,X-RAY DIFFRACTION,2.3,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,G4T,2018-08-28T00:00:00.000+00:00,True
+AKT1,6HHJ,1,X-RAY DIFFRACTION,2.3,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,G4H,2018-08-28T00:00:00.000+00:00,True
+AKT1,6BUU,1,X-RAY DIFFRACTION,2.4,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,MN,2017-12-11T00:00:00.000+00:00,True
+AKT1,3MV5,1,X-RAY DIFFRACTION,2.47,Homo sapiens,v-akt murine thymoma viral oncogene homolog 1 (AKT1),1,MN,2010-05-03T00:00:00.000+00:00,True
+AKT1,6HHH,1,X-RAY DIFFRACTION,2.7,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,G4Q,2018-08-28T00:00:00.000+00:00,True
+AKT1,6HHI,1,X-RAY DIFFRACTION,2.7,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,G4N,2018-08-28T00:00:00.000+00:00,True
+AKT1,4EKK,1,X-RAY DIFFRACTION,2.8,Homo sapiens,RAC-alpha serine/threonine-protein kinase,2,ANP;MN,2012-04-09T00:00:00.000+00:00,True
+AKT1,6HHF,1,X-RAY DIFFRACTION,2.9,Homo sapiens,RAC-alpha serine/threonine-protein kinase,1,G4K,2018-08-28T00:00:00.000+00:00,True
+AKT1,1UNQ,1,X-RAY DIFFRACTION,0.98,Homo sapiens,RAC-ALPHA SERINE/THREONINE KINASE,0,,2003-09-12T00:00:00.000+00:00,False
+AKT1,1UNR,1,X-RAY DIFFRACTION,1.25,Homo sapiens,RAC-ALPHA SERINE/THREONINE KINASE,0,,2003-09-15T00:00:00.000+00:00,False
+AKT1,1H10,1,X-RAY DIFFRACTION,1.4,Homo sapiens,RAC-ALPHA SERINE/THREONINE KINASE,0,,2002-07-01T00:00:00.000+00:00,False
+AKT1,4GV1,1,X-RAY DIFFRACTION,1.49,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2012-08-30T00:00:00.000+00:00,False
+AKT1,1UNP,1,X-RAY DIFFRACTION,1.65,Homo sapiens,RAC-ALPHA SERINE/THREONINE KINASE,0,,2003-09-12T00:00:00.000+00:00,False
+AKT1,3QKL,1,X-RAY DIFFRACTION,1.9,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2011-02-01T00:00:00.000+00:00,False
+AKT1,2UZR,1,X-RAY DIFFRACTION,1.94,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2007-05-01T00:00:00.000+00:00,False
+AKT1,4EKL,1,X-RAY DIFFRACTION,2.0,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2012-04-09T00:00:00.000+00:00,False
+AKT1,6CCY,1,X-RAY DIFFRACTION,2.18,Homo sapiens,"RAC-alpha serine/threonine-protein kinase,PIFtide",0,,2018-02-07T00:00:00.000+00:00,False
+AKT1,4EJN,1,X-RAY DIFFRACTION,2.19,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2012-04-06T00:00:00.000+00:00,False
+AKT1,3CQU,1,X-RAY DIFFRACTION,2.2,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2008-04-03T00:00:00.000+00:00,False
+AKT1,3QKM,1,X-RAY DIFFRACTION,2.2,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2011-02-01T00:00:00.000+00:00,False
+AKT1,3QKK,1,X-RAY DIFFRACTION,2.3,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2011-02-01T00:00:00.000+00:00,False
+AKT1,2UZS,1,X-RAY DIFFRACTION,2.46,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2007-05-01T00:00:00.000+00:00,False
+AKT1,29MJ,1,X-RAY DIFFRACTION,2.5,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2026-03-23T00:00:00.000+00:00,False
+AKT1,3OW4,1,X-RAY DIFFRACTION,2.6,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2010-09-17T00:00:00.000+00:00,False
+AKT1,3O96,1,X-RAY DIFFRACTION,2.7,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2010-08-03T00:00:00.000+00:00,False
+AKT1,3OCB,1,X-RAY DIFFRACTION,2.7,Homo sapiens,v-akt murine thymoma viral oncogene homolog 1 (AKT1),0,,2010-08-09T00:00:00.000+00:00,False
+AKT1,5KCV,1,X-RAY DIFFRACTION,2.7,Homo sapiens,RAC-alpha serine/threonine-protein kinase,0,,2016-06-07T00:00:00.000+00:00,False
+GLS,5U0I,1,X-RAY DIFFRACTION,1.423,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",1,NA,2016-11-24T00:00:00.000+00:00,True
+GLS,5U0J,1,X-RAY DIFFRACTION,1.72,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",1,NA,2016-11-24T00:00:00.000+00:00,True
+GLS,4O7D,1,X-RAY DIFFRACTION,2.3,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",1,ONL,2013-12-24T00:00:00.000+00:00,True
+GLS,5JYO,1,X-RAY DIFFRACTION,2.098,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2016-05-15T00:00:00.000+00:00,False
+GLS,3VOY,1,X-RAY DIFFRACTION,2.2,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,3UO9,1,X-RAY DIFFRACTION,2.3,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2011-11-16T00:00:00.000+00:00,False
+GLS,3VP1,1,X-RAY DIFFRACTION,2.3,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,3CZD,1,X-RAY DIFFRACTION,2.4,Homo sapiens,Glutaminase kidney isoform,0,,2008-04-29T00:00:00.000+00:00,False
+GLS,3VOZ,1,X-RAY DIFFRACTION,2.4,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,3VP0,1,X-RAY DIFFRACTION,2.4,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,5HL1,1,X-RAY DIFFRACTION,2.4,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2016-01-14T00:00:00.000+00:00,False
+GLS,5WJ6,1,X-RAY DIFFRACTION,2.445,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2017-07-21T00:00:00.000+00:00,False
+GLS,5WJ6,2,X-RAY DIFFRACTION,2.445,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2017-07-21T00:00:00.000+00:00,False
+GLS,3VP4,1,X-RAY DIFFRACTION,2.45,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,5FI2,1,X-RAY DIFFRACTION,2.5,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2015-12-22T00:00:00.000+00:00,False
+GLS,5FI7,1,X-RAY DIFFRACTION,2.5,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2015-12-22T00:00:00.000+00:00,False
+GLS,6UJM,1,X-RAY DIFFRACTION,2.5,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2019-10-03T00:00:00.000+00:00,False
+GLS,6UL9,1,X-RAY DIFFRACTION,2.5,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2019-10-07T00:00:00.000+00:00,False
+GLS,5FI6,1,X-RAY DIFFRACTION,2.52,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2015-12-22T00:00:00.000+00:00,False
+GLS,3UNW,1,X-RAY DIFFRACTION,2.56,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2011-11-16T00:00:00.000+00:00,False
+GLS,3VP2,1,X-RAY DIFFRACTION,2.7,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,3VP3,1,X-RAY DIFFRACTION,2.7,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2012-02-23T00:00:00.000+00:00,False
+GLS,5JYP,1,X-RAY DIFFRACTION,2.74,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2016-05-15T00:00:00.000+00:00,False
+GLS,5D3O,1,X-RAY DIFFRACTION,2.791,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2015-08-06T00:00:00.000+00:00,False
+GLS,6UK6,1,X-RAY DIFFRACTION,2.9,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2019-10-04T00:00:00.000+00:00,False
+GLS,5I94,1,X-RAY DIFFRACTION,2.983,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2016-02-19T00:00:00.000+00:00,False
+GLS,6UJG,1,X-RAY DIFFRACTION,3.0,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2019-10-03T00:00:00.000+00:00,False
+GLS,6UKB,1,X-RAY DIFFRACTION,3.0,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2019-10-04T00:00:00.000+00:00,False
+GLS,6LOX,1,X-RAY DIFFRACTION,3.2,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2020-01-07T00:00:00.000+00:00,False
+GLS,5UQE,1,X-RAY DIFFRACTION,3.6,Homo sapiens,"Glutaminase kidney isoform, mitochondrial",0,,2017-02-08T00:00:00.000+00:00,False
+MTOR,6M4U,2,X-RAY DIFFRACTION,2.2,Homo sapiens,Serine/threonine-protein kinase mTOR,1,ZN,2020-03-09T00:00:00.000+00:00,True
+MTOR,6BCX,1,ELECTRON MICROSCOPY,3.23,Homo sapiens,Serine/threonine-protein kinase mTOR,2,ATP;MG,2017-10-20T00:00:00.000+00:00,True
+MTOR,4JSP,1,X-RAY DIFFRACTION,3.3,Homo sapiens,Serine/threonine-protein kinase mTOR,2,AGS;MG,2013-03-22T00:00:00.000+00:00,True
+MTOR,4JSV,1,X-RAY DIFFRACTION,3.5,Homo sapiens,Serine/threonine-protein kinase mTOR,3,ADP;MG;MGF,2013-03-22T00:00:00.000+00:00,True
+MTOR,6BCU,1,ELECTRON MICROSCOPY,3.8,Homo sapiens,"Serine/threonine-protein kinase mTOR,Serine/threonine-protein kinase mTOR",3,ATP;GTP;MG,2017-10-20T00:00:00.000+00:00,True
+MTOR,3JBZ,1,ELECTRON MICROSCOPY,28.0,Homo sapiens,Serine/threonine-protein kinase mTOR,3,ADP;MG;MGF,2015-11-03T00:00:00.000+00:00,True
+MTOR,4DRI,2,X-RAY DIFFRACTION,1.45,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2012-02-17T00:00:00.000+00:00,False
+MTOR,5GPG,2,X-RAY DIFFRACTION,1.67,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2016-08-02T00:00:00.000+00:00,False
+MTOR,5WBH,1,X-RAY DIFFRACTION,1.75,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2017-06-29T00:00:00.000+00:00,False
+MTOR,4DRJ,2,X-RAY DIFFRACTION,1.8,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2012-02-17T00:00:00.000+00:00,False
+MTOR,3FAP,2,X-RAY DIFFRACTION,1.85,Homo sapiens,FKBP12-RAPAMYCIN ASSOCIATED PROTEIN,0,,1999-05-06T00:00:00.000+00:00,False
+MTOR,1NSG,2,X-RAY DIFFRACTION,2.2,Homo sapiens,FKBP-RAPAMYCIN ASSOCIATED PROTEIN (FRAP),0,,1997-07-01T00:00:00.000+00:00,False
+MTOR,2FAP,2,X-RAY DIFFRACTION,2.2,Homo sapiens,FRAP,0,,1998-09-22T00:00:00.000+00:00,False
+MTOR,4DRH,2,X-RAY DIFFRACTION,2.3,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2012-02-17T00:00:00.000+00:00,False
+MTOR,1AUE,1,X-RAY DIFFRACTION,2.33,Homo sapiens,FKBP-RAPAMYCIN ASSOCIATED PROTEIN,0,,1997-08-25T00:00:00.000+00:00,False
+MTOR,1FAP,2,X-RAY DIFFRACTION,2.7,Homo sapiens,FRAP,0,,1996-03-15T00:00:00.000+00:00,False
+MTOR,4FAP,2,X-RAY DIFFRACTION,2.8,Homo sapiens,FKBP12-RAPAMYCIN ASSOCIATED PROTEIN,0,,1999-05-06T00:00:00.000+00:00,False
+MTOR,5WBY,1,X-RAY DIFFRACTION,3.1,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2017-06-29T00:00:00.000+00:00,False
+MTOR,6M4W,3,X-RAY DIFFRACTION,3.11,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2020-03-09T00:00:00.000+00:00,False
+MTOR,4JSN,1,X-RAY DIFFRACTION,3.2,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2013-03-22T00:00:00.000+00:00,False
+MTOR,5WBU,1,X-RAY DIFFRACTION,3.42,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2017-06-29T00:00:00.000+00:00,False
+MTOR,4JT5,1,X-RAY DIFFRACTION,3.45,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2013-03-22T00:00:00.000+00:00,False
+MTOR,4JSX,1,X-RAY DIFFRACTION,3.5,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2013-03-22T00:00:00.000+00:00,False
+MTOR,4JT6,1,X-RAY DIFFRACTION,3.6,Homo sapiens,mTOR,0,,2013-03-22T00:00:00.000+00:00,False
+MTOR,5H64,1,ELECTRON MICROSCOPY,4.4,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2016-11-10T00:00:00.000+00:00,False
+MTOR,5ZCS,1,ELECTRON MICROSCOPY,4.9,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2018-02-20T00:00:00.000+00:00,False
+MTOR,5FLC,4,ELECTRON MICROSCOPY,5.9,Homo sapiens,SERINE/THREONINE-PROTEIN KINASE MTOR,0,,2015-10-23T00:00:00.000+00:00,False
+MTOR,2GAQ,1,SOLUTION NMR,,Homo sapiens,FKBP12-rapamycin complex-associated protein,0,,2006-03-09T00:00:00.000+00:00,False
+MTOR,2NPU,1,SOLUTION NMR,,Homo sapiens,FKBP12-rapamycin complex-associated protein,0,,2006-10-30T00:00:00.000+00:00,False
+MTOR,2RSE,2,SOLUTION NMR,,Homo sapiens,Serine/threonine-protein kinase mTOR,0,,2012-01-25T00:00:00.000+00:00,False
+NFE2L2,2FLU,2,X-RAY DIFFRACTION,1.5,,Nrf2,0,,2006-01-06T00:00:00.000+00:00,False
+NFE2L2,9T8Y,2,X-RAY DIFFRACTION,1.795,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2025-11-13T00:00:00.000+00:00,False
+NFE2L2,4IFL,2,X-RAY DIFFRACTION,1.8,Homo sapiens,Nrf2 peptide,0,,2012-12-14T00:00:00.000+00:00,False
+NFE2L2,8HZ8,2,X-RAY DIFFRACTION,1.81,synthetic construct,NRF2 peptide,0,,2023-01-08T00:00:00.000+00:00,False
+NFE2L2,7K2A,2,X-RAY DIFFRACTION,1.9,Homo sapiens,ACE-LEU-ASP-GLU-GLU-THR-GLY-GLU-PHE-ALA-NH2,0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,5WFV,2,X-RAY DIFFRACTION,1.91,Homo sapiens,Nrf2 ETGE peptide,0,,2017-07-12T00:00:00.000+00:00,False
+NFE2L2,7K2K,2,X-RAY DIFFRACTION,1.98,Homo sapiens,BAL-ASP-GLU-GLU-THR-GLY-GLU,0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,7K2E,2,X-RAY DIFFRACTION,2.03,Homo sapiens,GLY-ASP-GLU-GLU-THR-GLY-GLU,0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,8EJR,2,X-RAY DIFFRACTION,2.08,Homo sapiens,Linear peptide from Nuclear factor erythroid 2-related factor 2,0,,2022-09-18T00:00:00.000+00:00,False
+NFE2L2,7K2C,2,X-RAY DIFFRACTION,2.11,synthetic construct,"Nrf2 peptide,ADEETGEAA",0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,9T95,2,X-RAY DIFFRACTION,2.145,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2025-11-13T00:00:00.000+00:00,False
+NFE2L2,7K28,2,X-RAY DIFFRACTION,2.15,synthetic construct,"Nrf2 peptide,ADEETGEFL",0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,3ZGC,2,X-RAY DIFFRACTION,2.2,Homo sapiens,NUCLEAR FACTOR ERYTHROID 2-RELATED FACTOR 2,0,,2012-12-17T00:00:00.000+00:00,False
+NFE2L2,7K29,2,X-RAY DIFFRACTION,2.2,Homo sapiens,ACE-LEU-ASP-GLU-GLU-THR-GLY-GLU-ALA-LEU-NH2,0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,7K2D,2,X-RAY DIFFRACTION,2.21,synthetic construct,"Nrf2 linear peptide, Ace-GDEETGE-NH2",0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,7X5E,2,X-RAY DIFFRACTION,2.3,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2022-03-04T00:00:00.000+00:00,False
+NFE2L2,7X5G,2,X-RAY DIFFRACTION,2.3,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2022-03-04T00:00:00.000+00:00,False
+NFE2L2,7K2B,2,X-RAY DIFFRACTION,2.31,Homo sapiens,ACE-ALA-ASP-GLU-GLU-THR-GLY-GLU-PHE-ALA-NH2,0,,2020-09-08T00:00:00.000+00:00,False
+NFE2L2,6T7V,2,X-RAY DIFFRACTION,2.6,Homo sapiens,LEU-ASP-PRO-GLU-THR-GLY-GLU-PHE-LEU,0,,2019-10-23T00:00:00.000+00:00,False
+NFE2L2,7X5F,2,X-RAY DIFFRACTION,2.6,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2022-03-04T00:00:00.000+00:00,False
+NFE2L2,8EJS,2,X-RAY DIFFRACTION,2.82,Homo sapiens,Peptide from Nuclear factor erythroid 2-related factor 2,0,,2022-09-18T00:00:00.000+00:00,False
+NFE2L2,2LZ1,1,SOLUTION NMR,,Homo sapiens,Nuclear factor erythroid 2-related factor 2,0,,2012-09-22T00:00:00.000+00:00,False
+NFE2L2,7O7B,1,SOLUTION NMR,,Homo sapiens,Isoform 3 of Nuclear factor erythroid 2-related factor 2,0,,2021-04-13T00:00:00.000+00:00,False
+NQO1,8OK0,1,X-RAY DIFFRACTION,1.6,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,1,PMS,2023-03-26T00:00:00.000+00:00,True
+NQO1,1D4A,1,X-RAY DIFFRACTION,1.7,Homo sapiens,QUINONE REDUCTASE,0,,1999-10-01T00:00:00.000+00:00,False
+NQO1,1KBQ,1,X-RAY DIFFRACTION,1.8,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2001-11-06T00:00:00.000+00:00,False
+NQO1,1H69,1,X-RAY DIFFRACTION,1.86,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2001-06-08T00:00:00.000+00:00,False
+NQO1,10QV,1,X-RAY DIFFRACTION,1.9,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2026-02-02T00:00:00.000+00:00,False
+NQO1,1H66,1,X-RAY DIFFRACTION,2.0,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2001-06-06T00:00:00.000+00:00,False
+NQO1,5EA2,1,X-RAY DIFFRACTION,2.01,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2015-10-15T00:00:00.000+00:00,False
+NQO1,5FUQ,1,X-RAY DIFFRACTION,2.04,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2016-01-29T00:00:00.000+00:00,False
+NQO1,5A4K,1,X-RAY DIFFRACTION,2.093,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2015-06-10T00:00:00.000+00:00,False
+NQO1,4CET,1,X-RAY DIFFRACTION,2.2,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2013-11-12T00:00:00.000+00:00,False
+NQO1,1KBO,1,X-RAY DIFFRACTION,2.3,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2001-11-06T00:00:00.000+00:00,False
+NQO1,1QBG,1,X-RAY DIFFRACTION,2.3,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,1999-04-20T00:00:00.000+00:00,False
+NQO1,3JSX,1,X-RAY DIFFRACTION,2.45,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2009-09-11T00:00:00.000+00:00,False
+NQO1,1DXO,1,X-RAY DIFFRACTION,2.5,Homo sapiens,QUINONE REDUCTASE,0,,2000-01-12T00:00:00.000+00:00,False
+NQO1,1GG5,1,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2000-07-12T00:00:00.000+00:00,False
+NQO1,8RFN,1,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2023-12-13T00:00:00.000+00:00,False
+NQO1,9EZQ,1,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,9EZS,1,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,9EZS,2,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,9EZT,1,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,9EZT,2,X-RAY DIFFRACTION,2.5,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,6LLC,1,X-RAY DIFFRACTION,2.501,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2019-12-23T00:00:00.000+00:00,False
+NQO1,9EZR,1,X-RAY DIFFRACTION,2.51,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2024-04-14T00:00:00.000+00:00,False
+NQO1,4CF6,1,X-RAY DIFFRACTION,2.694,Homo sapiens,NAD(P)H DEHYDROGENASE [QUINONE] 1,0,,2013-11-13T00:00:00.000+00:00,False
+NQO1,8C9J,1,X-RAY DIFFRACTION,2.7,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2023-01-23T00:00:00.000+00:00,False
+NQO1,8RFM,1,X-RAY DIFFRACTION,2.7,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2023-12-13T00:00:00.000+00:00,False
+NQO1,2F1O,1,X-RAY DIFFRACTION,2.75,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2005-11-15T00:00:00.000+00:00,False
+NQO1,6FY4,1,X-RAY DIFFRACTION,2.76,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2018-03-10T00:00:00.000+00:00,False
+NQO1,5EAI,1,X-RAY DIFFRACTION,2.9,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2015-10-16T00:00:00.000+00:00,False
+NQO1,8PQN,1,X-RAY DIFFRACTION,3.8,Homo sapiens,NAD(P)H dehydrogenase [quinone] 1,0,,2023-07-11T00:00:00.000+00:00,False
+PRKAA1,6C9H,1,X-RAY DIFFRACTION,2.65,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2018-01-26T00:00:00.000+00:00,False
+PRKAA1,6C9G,1,X-RAY DIFFRACTION,2.7,Homo sapiens,"5'-AMP-activated protein kinase catalytic subunit alpha-1,5'-AMP-activated protein kinase catalytic subunit alpha-1",0,,2018-01-26T00:00:00.000+00:00,False
+PRKAA1,6C9F,1,X-RAY DIFFRACTION,2.924,Homo sapiens,"5'-AMP-activated protein kinase catalytic subunit alpha-1,5'-AMP-activated protein kinase catalytic subunit alpha-1",0,,2018-01-26T00:00:00.000+00:00,False
+PRKAA1,4RED,1,X-RAY DIFFRACTION,2.95,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2014-09-22T00:00:00.000+00:00,False
+PRKAA1,5EZV,1,X-RAY DIFFRACTION,2.99,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-2/alpha-1 RIM SWAP chimera,0,,2015-11-26T00:00:00.000+00:00,False
+PRKAA1,6C9J,1,X-RAY DIFFRACTION,3.05,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2018-01-26T00:00:00.000+00:00,False
+PRKAA1,7JHG,1,ELECTRON MICROSCOPY,3.47,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2020-07-20T00:00:00.000+00:00,False
+PRKAA1,7JHH,1,ELECTRON MICROSCOPY,3.92,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2020-07-20T00:00:00.000+00:00,False
+PRKAA1,7M74,1,ELECTRON MICROSCOPY,3.93,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2021-03-26T00:00:00.000+00:00,False
+PRKAA1,4RER,1,X-RAY DIFFRACTION,4.047,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2014-09-23T00:00:00.000+00:00,False
+PRKAA1,4REW,1,X-RAY DIFFRACTION,4.58,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2014-09-24T00:00:00.000+00:00,False
+PRKAA1,7JIJ,2,X-RAY DIFFRACTION,5.5,Homo sapiens,5'-AMP-activated protein kinase catalytic subunit alpha-1,0,,2020-07-23T00:00:00.000+00:00,False

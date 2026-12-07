@@ -1,0 +1,2 @@
+item,source,required_score,retrieved_date,n_nodes,n_edges,note
+ppi_network,"STRING DB API (functional network, species=Homo sapiens 9606)",400,2026-12-05,45,430,combined score 为证据置信度；拓扑指标仅作排序先验

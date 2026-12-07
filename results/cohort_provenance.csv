@@ -1,0 +1,4 @@
+item,source,retrieved_date,note
+expression,"TCGA-LUAD STAR-Counts (GENCODE v36, unstranded)",2026-12-06,本机 raw 目录汇总，原始计数
+mutation,"GDC API, TCGA-LUAD Masked Somatic Mutation (open)",2026-12-06,功能突变：Missense/Nonsense/Indel/Splice/Start/Nonstop
+clinical,历史本地 TCGA_LUAD_clin_clean.csv,2026-12-06,OS_time/OS_event/age/sex/stage/histology

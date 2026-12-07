@@ -1,0 +1,11 @@
+drug,smiles,status,source,fetched
+metformin,CN(C)C(=N)N=C(N)N,ok,PubChem PUG-REST,2026-12-06
+canagliflozin,CC1=C(C=C(C=C1)C2C(C(C(C(O2)CO)O)O)O)CC3=CC=C(S3)C4=CC=C(C=C4)F,ok,PubChem PUG-REST,2026-12-06
+brusatol,CC1=C(C(=O)CC2(C1CC3C45C2C(C(C(C4C(C(=O)O3)OC(=O)C=C(C)C)(OC5)C(=O)OC)O)O)C)O,ok,PubChem PUG-REST,2026-12-06
+simvastatin,CCC(C)(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC3CC(CC(=O)O3)O)C,ok,PubChem PUG-REST,2026-12-06
+atorvastatin,CC(C)C1=C(C(=C(N1CCC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4,ok,PubChem PUG-REST,2026-12-06
+celecoxib,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,ok,PubChem PUG-REST,2026-12-06
+hydroxychloroquine,CCN(CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl)CCO,ok,PubChem PUG-REST,2026-12-06
+telaglenastat (CB-839),C1=CC=NC(=C1)CC(=O)NC2=NN=C(S2)CCCCC3=NN=C(C=C3)NC(=O)CC4=CC(=CC=C4)OC(F)(F)F,ok,PubChem PUG-REST,2026-12-06
+sapanisertib (MLN0128),CC(C)N1C2=NC=NC(=C2C(=N1)C3=CC4=C(C=C3)OC(=N4)N)N,ok,PubChem PUG-REST,2026-12-06
+dicoumarol,C1=CC=C2C(=C1)C(=C(C(=O)O2)CC3=C(C4=CC=CC=C4OC3=O)O)O,ok,PubChem PUG-REST,2026-12-06

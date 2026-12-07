@@ -1,0 +1,10 @@
+variable,vif,collinear
+age,1.038,False
+cond_mut,1.339,False
+kras_mut,1.024,False
+sex_male,1.047,False
+myeloid_macro,1.997,False
+interferon,1.787,False
+nrf2_redox,2.139,False
+glutamine,1.983,False
+t_cell_lymphoid,1.833,False

@@ -1,0 +1,11 @@
+drug,fda_generic,faers_total,serious_count,death_count,serious_rate
+metformin,metformin,446668.0,299107.0,36766.0,0.67
+canagliflozin,canagliflozin,31178.0,19973.0,720.0,0.641
+brusatol,brusatol,,,,
+simvastatin,simvastatin,264540.0,190844.0,23097.0,0.721
+atorvastatin,atorvastatin,252399.0,163409.0,19163.0,0.647
+celecoxib,celecoxib,132412.0,93031.0,12749.0,0.703
+hydroxychloroquine,hydroxychloroquine,153498.0,119439.0,12129.0,0.778
+telaglenastat (CB-839),telaglenastat,,,,
+sapanisertib (MLN0128),sapanisertib,,,,
+dicoumarol,dicoumarol,,,,

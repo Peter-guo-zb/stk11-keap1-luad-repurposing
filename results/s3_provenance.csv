@@ -1,0 +1,17 @@
+item,source,generated_date,note
+disease_targets,先验锚点(02清单) + TCGA-LUAD S2 DE,2026-12-06,evidence_score=0.5*prior+0.5*DE(-log10 padj 归一化)；tier 按 DE 阈值判定
+drug_targets,方案第7节初筛池 + 公开机制映射(文献先验),2026-12-06,外部药靶库当前不可达；DrugBank/ChEMBL ID 与 SMILES 待库恢复后复核回填
+chembl_target_id,"ChEMBL API (EBI), target by UniProt accession",2026-12-06,6 靶点 ChEMBL ID 核对；mechanism 32 条见 chembl_target_mechanism.csv；DrugBank ID 仍待药靶库恢复回填
+faers_event_safety,openFDA drug/event (FAERS) API,2026-12-06,按通用名统计 total/serious/death 计数与严重率；6 上市药有报告，4 在研/天然产物无公开报告；自发报告库，报告量受上市时长/暴露量影响，不作毒性强弱排名
+admetai_predictions,"ADMET-AI 公开 REST 服务 (Chemprop-RDKit, TDC 41 终点)",2026-12-06,10 药批量预测；分类终点为阳性概率 0-1（非标签），回归终点为对应单位；无适用域校正，盐/金属结构也出值；模型概率需结合临床证据解读
+admet_safety_summary,ADMET-AI 模型概率 + openFDA FAERS 合并,2026-12-06,"risk_core=mean(hERG,DILI,AMES,carcinogen)；safety_score=1-risk_core；risk_flags 为概率>0.5 终点；模型安全分为代理指标，非实测毒性"
+b4_id_mapping_boundary,ChEMBL API / PubChem PUG-REST / DGIdb / OpenTargets 可达性复核,2026-12-06,靶点侧 ChEMBL ID 已回填；药物 molecule ChEMBL ID、DrugBank ID 及药物-疾病适应症等级当前公开源不可达，未编造，留空待人工/库恢复核对；详见 source_reachability.md
+molecule_chembl_id,"ChEMBL API, canonical_smiles 结构精确匹配(RDKit 标准化)",2026-12-06,7/10 命中并回填；未命中 3 药(metformin/canagliflozin/atorvastatin)因盐型/互变异构标准化差异留空，待人工按同义词核对；不编造 ID
+indication_grade,openFDA drug/label(indications_and_usage) + ClinicalTrials.gov v2,2026-12-06,分级 approved/clinical_trial/preclinical；CT.gov 计数为检索返回条数(pageSize=20 截断)；试验明细见 clinical_trials_evidence.csv
+drugbank_id,"go.drugbank.com 在线搜索(Best match 药物详情页链接 URL)",2026-12-06,9/10 药命中并回填 drugbank_id；brusatol 为天然产物 DrugBank 未收录留空；各药标签(Approved/Investigational)取自搜索结果；未下载全库，按通用名逐条人工核对；检索日期 2026-12-06
+priority_admet_merge,ADMET-AI 安全汇总 + drug_targets DB ID 合并入主排序表,2026-12-06,新增 admetai_safety_score/risk_core/risk_flags 及各终点模型分与 FAERS 严重/死亡计数；原 safety_score=0.5 占位快照保留，priority_score/tier 不重算；模型分仅作安全性旁证未回代排序加权；脚本 06c_priority_admet_merge.py
+c2_metadata_rebuild,00b_build_matrix_metadata.py（基于补跑后 mutation_status_by_patient.csv）,2026-12-06,MAF 补跑失败清零、患者覆盖 420→422；metadata 重建 n=501，maf_covered 376（原374），Mut 130/WT 371；分组 DoubleMut20/KEAP1only67/STK11only43/WT246/WT_uncovered125；仅 A5C7 由假定 WT 升入 KEAP1only/Mut，6774 仍归 WT
+s2_resensitivity_rerun,01_de_enrichment_scores.py 重跑（新 metadata）,2026-12-06,"补跑后 S2 敏感性复核：DE 预过滤 31319 基因、设计矩阵满秩(501×8, 残差df493)；锚点 NQO1/SLC7A11/GCLC/GCLM/GLS/NFE2L2 方向零翻转；全基因 log2FC r=0.9987；Cox n=491/事件179，cond_mut 主效应仍不显著、签名方向一致；交集 3 靶标与先验 4 条分组不变；de 旁证值已刷新至新 DE，priority_score/tier 与主排序快照未重算"
+molecule_chembl_id_inchikey,PubChem PUG-REST InChIKey -> ChEMBL API molecule_structures__standard_inchi_key,2026-12-06,04e 补遗：04d 结构 SMILES 精确匹配未命中的 metformin/canagliflozin/atorvastatin 经 InChIKey 途径唯一命中并二次核对详情页 InChIKey/pref_name；CHEMBL1431 / CHEMBL2048484 / CHEMBL1487，均 max_phase 4；最终 10/10 药物 molecule ChEMBL ID 非空；脚本 04e_inchikey_chembl_match.py
+provenance_status_correction,2026-12-06 多轮回填后状态复核,2026-12-06,本表早期行中‘DrugBank/ChEMBL ID 待库恢复回填’‘药物 molecule ChEMBL 7/10 留空’‘药靶库不可达’等描述为当时快照；以最新行为准：靶点 ChEMBL 6/6 核心锚点已核对，药物 molecule ChEMBL 10/10 非空，DrugBank 11/12（brusatol 未收录），适应症分级已完成；详见 04_方法学数据源与版本说明.md 第 3 节
+chembl_target_id_noncore,UniProt REST (人源 9606) accession -> ChEMBL API target by accession,2026-12-06,非核心靶点补映射：HMGCR P04035→CHEMBL402、PTGS2 P35354→CHEMBL230、ATG7 O95352→CHEMBL2321621（均 SINGLE PROTEIN，不取 PPI 复合物/家族/选择性组）；ATG5 Q9H1Y0 在 ChEMBL 无对应 drug target 条目，留空标注；核对记录见 chembl_targets_check.csv

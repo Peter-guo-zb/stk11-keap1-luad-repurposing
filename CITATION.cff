@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the minimal derived dataset in your research, please
+  cite the archived Zenodo record (DOI added after deposit) and the accompanying
+  Frontiers in Oncology manuscript.
+title: >-
+  Network Pharmacology and Computational Repurposing Identify Metabolic and Redox
+  Targets for Immunosensitization of STK11/KEAP1 Co-mutant Non-small Cell Lung Cancer
+type: software
+abstract: >-
+  Reproducible code and minimal derived dataset for an in silico network-pharmacology
+  / drug-repurposing analysis of STK11/KEAP1/NFE2L2 functional-mutant versus wild-type
+  TCGA-LUAD samples, comprising differential expression, Hallmark GSEA, immune/metabolic
+  signatures, adjusted Cox regression, STRING PPI network ranking, Vina docking,
+  ADMET-AI profiling and openFDA FAERS counts.
+authors:
+  - family-names: Guo
+    given-names: Zhibin
+    affiliation: Department of Thoracic Surgery, People's Hospital of Cangzhou, Cangzhou, Hebei, China
+    # orcid: [ORCID iD, if available]
+  - family-names: Bai
+    given-names: Wenwu
+    affiliation: Department of Thoracic Surgery, People's Hospital of Cangzhou, Cangzhou, Hebei, China
+  - family-names: Cao
+    given-names: Xinchao
+    affiliation: Department of Thoracic Surgery, People's Hospital of Cangzhou, Cangzhou, Hebei, China
+  - family-names: Jia
+    given-names: Haiyan
+    affiliation: Department of Clinical Laboratory, People's Hospital of Cangzhou, Cangzhou, Hebei, China
+  - family-names: Xing
+    given-names: Liuqing
+    affiliation: Department of Operating Room, People's Hospital of Cangzhou, Cangzhou, Hebei, China
+keywords:
+  - lung adenocarcinoma
+  - STK11
+  - KEAP1
+  - immune desert
+  - drug repurposing
+  - network pharmacology
+  - NRF2
+  - glutaminase
+license: MIT
+year: 2026
+repository-code: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
+# TODO after archiving on Zenodo (permanent DOI assigned by Zenodo):
+# doi: 10.5281/zenodo.XXXXXXX
+# preferred-citation:
+#   type: article
+#   title: <manuscript title>
+#   journal: Frontiers in Oncology
+#   year: 2026
+references:
+  - type: dataset
+    title: TCGA-LUAD STAR-Counts and open MAF files
+    database: NCI Genomic Data Commons
+    url: https://portal.gdc.cancer.gov

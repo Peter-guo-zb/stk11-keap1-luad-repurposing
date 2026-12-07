@@ -1,0 +1,12 @@
+factor,level,n
+condition,WT,371
+condition,Mut,130
+sex,female,271
+sex,male,230
+KRAS,0,366
+KRAS,1,135
+stage,I,268
+stage,II,120
+stage,III,80
+stage,IV,25
+stage,Unknown,8
