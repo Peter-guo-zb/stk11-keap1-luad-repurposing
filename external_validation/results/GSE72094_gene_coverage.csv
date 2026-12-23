@@ -1,0 +1,8 @@
+signature,n_total,n_present,n_missing,present_genes,missing_genes
+cd8_t,5,5,0,CD8A;CD8B;GZMB;PRF1;IFNG,
+cd4_eff,4,4,0,CD4;TBX21;IL2;CD40LG,
+treg,4,4,0,FOXP3;IL2RA;CTLA4;TIGIT,
+myeloid_macro,5,5,0,CD68;CD163;MSR1;S100A8;S100A9,
+interferon,5,5,0,STAT1;IRF7;IFIT1;IFIT3;MX1,
+nrf2_redox,6,6,0,NFE2L2;NQO1;HMOX1;GCLC;GCLM;SLC7A11,
+glutamine,4,4,0,GLS;GLUD1;SLC1A5;SLC7A5,

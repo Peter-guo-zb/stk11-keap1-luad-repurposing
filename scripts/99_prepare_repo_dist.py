@@ -53,6 +53,19 @@ RESULTS_FILES = [
     "s1_build.log", "s2_run.log", "s2_rerun.log",
 ]
 
+# --- External GEO validation: scripts + small derived tables only; raw arrays excluded ---
+EXTERNAL_SCRIPTS = [
+    "00_download_platforms.py", "01_download_matrix.py",
+    "02_reproduce.py", "03_summary.py",
+]
+EXTERNAL_RESULTS = [
+    "GSE68465_cox_univariate.csv", "GSE68465_cox_multivariable.csv", "GSE68465_cox_combined.csv",
+    "GSE68465_gene_coverage.csv", "GSE68465_metadata_parsed.csv", "GSE68465_signature_scores.csv",
+    "GSE72094_cox_univariate.csv", "GSE72094_cox_multivariable.csv", "GSE72094_cox_combined.csv",
+    "GSE72094_gene_coverage.csv", "GSE72094_metadata_parsed.csv", "GSE72094_signature_scores.csv",
+    "GSE72094_stk11_compare.csv", "External_Validation_Summary.md",
+]
+
 # --- Repository metadata copied to the dist root ---
 META_FILES = [
     "README.md", "DATA_AVAILABILITY.md", "MANIFEST.md", "requirements.txt",
@@ -97,6 +110,23 @@ def main() -> None:
         else:
             excluded.append(f"results/{rel} (missing)")
 
+    # External validation scripts + derived tables
+    ext_src = ROOT / "external_validation"
+    for name in EXTERNAL_SCRIPTS:
+        src = ext_src / "scripts" / name
+        if src.exists():
+            _copy(src, DIST / "external_validation" / "scripts" / name)
+            included.append(f"external_validation/scripts/{name}")
+        else:
+            excluded.append(f"external_validation/scripts/{name} (missing)")
+    for rel in EXTERNAL_RESULTS:
+        src = ext_src / "results" / rel
+        if src.exists():
+            _copy(src, DIST / "external_validation" / "results" / rel)
+            included.append(f"external_validation/results/{rel}")
+        else:
+            excluded.append(f"external_validation/results/{rel} (missing)")
+
     # Metadata to dist root
     for name in META_FILES:
         src = PUBLIC / name
@@ -117,6 +147,7 @@ def main() -> None:
     excluded.append("results/bak_pre_refill_s2/ (backup snapshot)")
     excluded.append("results/gsea/, results/ora/ (intermediate enrichment outputs)")
     excluded.append("*.bak*, **/bak_pre_refill/ (curation backups)")
+    excluded.append("external_validation/data/ (GEO series matrices, platform soft/annot, probe maps; regenerable from GEO)")
 
     total = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())
     print(f"repo_dist assembled at: {DIST}")

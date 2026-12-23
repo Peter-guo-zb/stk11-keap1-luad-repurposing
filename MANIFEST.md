@@ -28,6 +28,15 @@ project root `课题A_STK11_KEAP1免疫荒漠重定位/`.
 | `06b_drugbank_id_backfill.py` | DrugBank ID backfill and verification |
 | `06c_priority_admet_merge.py` | Merge model safety scores and DB IDs into priority table |
 
+### `external_validation/scripts/` — independent GEO LUAD cohort reproduction
+
+| Script | Stage |
+|---|---|
+| `00_download_platforms.py` | Fetch GEO platform annotation files (GPL96, GPL15048) |
+| `01_download_matrix.py` | Resumable chunked download of GSE68465 / GSE72094 series matrices |
+| `02_reproduce.py` | Probe-to-gene mapping, signature scoring, univariate/multivariable/combined Cox, STK11 MWU comparison |
+| `03_summary.py` | Direction-consistency summary against the TCGA Cox baseline |
+
 ## 2. Minimal dataset — commit (small tables only)
 
 ### `data/`
@@ -54,6 +63,16 @@ project root `课题A_STK11_KEAP1免疫荒漠重定位/`.
   `network_provenance.csv`, `s3_provenance.csv`, `source_reachability.md`.
 - Run logs: `results/s1_build.log`, `results/s2_run.log`, `results/s2_rerun.log`.
 
+### `external_validation/results/` — external cohort reproduction outputs
+- Per-cohort Cox models: `GSE68465_cox_univariate.csv`, `GSE68465_cox_multivariable.csv`,
+  `GSE68465_cox_combined.csv`, `GSE72094_cox_univariate.csv`, `GSE72094_cox_multivariable.csv`,
+  `GSE72094_cox_combined.csv`.
+- Coverage and clinical parse: `GSE68465_gene_coverage.csv`, `GSE72094_gene_coverage.csv`,
+  `GSE68465_metadata_parsed.csv`, `GSE72094_metadata_parsed.csv`.
+- Derived scores and STK11 comparison: `GSE68465_signature_scores.csv`,
+  `GSE72094_signature_scores.csv`, `GSE72094_stk11_compare.csv`.
+- Direction-consistency summary: `External_Validation_Summary.md`.
+
 ## 3. Excluded from the repository (see `.gitignore`)
 
 - **Expression matrices** `data/counts.csv`, `data/counts_symbol.csv`,
@@ -63,9 +82,13 @@ project root `课题A_STK11_KEAP1免疫荒漠重定位/`.
 - **Receptor PDBs** `data/structures/*.pdb`: re-fetchable from RCSB PDB by accession via
   `06_fetch_receptor_structures.py`.
 - **Docking poses** (`results/docking/poses/`, exported `*.pdbqt`): regenerable from `03a`.
+- **External GEO raw arrays** (`external_validation/data/`): GSE68465/GSE72094 series matrices,
+  platform soft/annot files and probe maps; regenerable from GEO via the
+  `external_validation/scripts/` download scripts.
 
 ## 4. External source attribution
 
 - TCGA-LUAD STAR-Counts and open MAF files: NCI Genomic Data Commons, https://portal.gdc.cancer.gov (retrieved 2026-12-06).
+- External validation cohorts: NCBI Gene Expression Omnibus, GSE68465 (GPL96) and GSE72094 (GPL15048), https://www.ncbi.nlm.nih.gov/geo.
 - STRING, ChEMBL, PubChem, MSigDB, openFDA FAERS, ClinicalTrials.gov, ADMET-AI service: see `07_References.md` and per-file provenance CSVs.
 - Receptor structures: RCSB Protein Data Bank, https://www.rcsb.org.

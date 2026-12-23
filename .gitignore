@@ -16,6 +16,10 @@ data/structures/*.pdb
 results/docking/poses/
 results/docking/**/*.pdbqt
 
+# --- External GEO raw arrays: fetched from GEO by external_validation download
+#     scripts; series matrices, platform soft/annot and probe maps are regenerable ---
+external_validation/data/
+
 # --- Python / OS noise ---
 __pycache__/
 *.pyc

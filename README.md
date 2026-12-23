@@ -17,6 +17,7 @@ matrix is not committed; it is regenerated from public TCGA-LUAD data as describ
 - Differential expression: PyDESeq2, Wald test, Benjamini–Hochberg FDR; threshold padj<0.05 and |log2FC|>1.
 - Enrichment: GSEA prerank against MSigDB Hallmark; ORA against KEGG / GO BP.
 - Network: STRING PPI (combined score ≥400), topology + DE + enrichment + signature correlation + safety weighted ranking.
+- External reproduction: two independent GEO LUAD microarray cohorts (GSE68465, GSE72094) reproduce the signature–OS associations under the same scoring and Cox specifications.
 - Validation: AutoDock Vina docking of leading pairs; 27 ADMET-AI endpoints plus openFDA FAERS counts.
 
 ## Repository layout
@@ -25,6 +26,7 @@ matrix is not committed; it is regenerated from public TCGA-LUAD data as describ
 scripts/              # numbered analysis scripts (see MANIFEST.md for stage mapping)
 data/                 # minimal curated tables; large matrices excluded (regenerable from GDC)
 results/              # summary result tables, provenance CSVs and run logs
+external_validation/  # independent GEO cohort reproduction: scripts and derived Cox tables
 MANIFEST.md           # committed / excluded file list
 requirements.txt      # pinned Python dependencies
 .gitignore
@@ -86,6 +88,16 @@ DATA_AVAILABILITY.md  # draft data-availability statement for the manuscript
    python scripts/03a_docking_vina.py
    ```
 
+7. External GEO cohort reproduction (GSE68465, GSE72094):
+   ```bash
+   python external_validation/scripts/00_download_platforms.py
+   python external_validation/scripts/01_download_matrix.py
+   python external_validation/scripts/02_reproduce.py
+   python external_validation/scripts/03_summary.py
+   ```
+   The GEO series matrices and platform annotation files are downloaded under
+   `external_validation/data/` and are not committed to the repository.
+
 > Some scripts reference local paths (e.g., the Vina executable, cached downloads). Adjust these
 > paths to your environment before running. External database versions and retrieval dates are
 > recorded in the per-file provenance CSVs under `results/`.
@@ -93,6 +105,7 @@ DATA_AVAILABILITY.md  # draft data-availability statement for the manuscript
 ## Data sources
 
 - NCI Genomic Data Commons (GDC), TCGA-LUAD STAR-Counts and open MAF files: https://portal.gdc.cancer.gov
+- NCBI Gene Expression Omnibus (GEO): GSE68465 (GPL96) and GSE72094 (GPL15048) external validation cohorts: https://www.ncbi.nlm.nih.gov/geo
 - STRING: https://string-db.org · ChEMBL: https://www.ebi.ac.uk/chembl · PubChem: https://pubchem.ncbi.nlm.nih.gov
 - MSigDB Hallmark: https://www.gsea-msigdb.org/gsea/msigdb · openFDA FAERS: https://open.fda.gov
 - ClinicalTrials.gov: https://clinicaltrials.gov · RCSB PDB: https://www.rcsb.org
@@ -105,5 +118,6 @@ original terms; this repository redistributes only derived summary tables, not r
 
 ## Citation
 
-Repository: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
-[Manuscript citation and Zenodo archive DOI to be added upon acceptance.]
+- Repository: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
+- Zenodo archive (v1.0.0, permanent DOI): 10.5281/zenodo.24939210 (https://doi.org/10.5281/zenodo.24939210)
+- The accompanying Frontiers in Oncology manuscript citation will be added after acceptance.

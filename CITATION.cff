@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
   If you use this software or the minimal derived dataset in your research, please
-  cite the archived Zenodo record (DOI added after deposit) and the accompanying
+  cite the archived Zenodo record (DOI 10.5281/zenodo.24939210) and the accompanying
   Frontiers in Oncology manuscript.
 title: >-
   Network Pharmacology and Computational Repurposing Identify Metabolic and Redox
@@ -17,7 +17,7 @@ authors:
   - family-names: Guo
     given-names: Zhibin
     affiliation: Department of Thoracic Surgery, People's Hospital of Cangzhou, Cangzhou, Hebei, China
-    # orcid: [ORCID iD, if available]
+    orcid: https://orcid.org/0000-0001-6164-1491
   - family-names: Bai
     given-names: Wenwu
     affiliation: Department of Thoracic Surgery, People's Hospital of Cangzhou, Cangzhou, Hebei, China
@@ -42,8 +42,7 @@ keywords:
 license: MIT
 year: 2026
 repository-code: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
-# TODO after archiving on Zenodo (permanent DOI assigned by Zenodo):
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24939210
 # preferred-citation:
 #   type: article
 #   title: <manuscript title>
