@@ -119,5 +119,5 @@ original terms; this repository redistributes only derived summary tables, not r
 ## Citation
 
 - Repository: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
-- Zenodo archive (v1.0.0, permanent DOI): 10.5281/zenodo.24939210 (https://doi.org/10.5281/zenodo.24939210)
+- Zenodo archive (v1.1.0, permanent DOI): 10.5281/zenodo.25562453 (https://doi.org/10.5281/zenodo.25562453)
 - The accompanying Frontiers in Oncology manuscript citation will be added after acceptance.

@@ -1,6 +1,6 @@
 # Data Availability Statement — Draft for Frontiers Submission
 
-> Repository pushed to GitHub and archived on Zenodo; the permanent DOI is 10.5281/zenodo.24939210 (record v1.0.0).
+> Repository pushed to GitHub and archived on Zenodo; the permanent DOI is 10.5281/zenodo.25562453 (record v1.1.0).
 
 ## Public datasets
 
@@ -18,7 +18,7 @@ All analysis scripts, curated drug–target and disease–gene tables, and the s
 underlying the reported figures and statistics are deposited in a public repository:
 
 - GitHub repository: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
-- Zenodo archive (permanent DOI): `10.5281/zenodo.24939210`
+- Zenodo archive (permanent DOI): `10.5281/zenodo.25562453`
 - Repository contents and committed/excluded file list: see `MANIFEST.md`.
 - The large expression count matrix is not redistributed; it is regenerable from the GDC raw
   counts using scripts `00_build_cohort.py`, `00a_extract_mutations.py` and
@@ -40,4 +40,4 @@ CSVs under `results/` and in `07_References.md`.
 
 > The TCGA-LUAD raw counts and MAF files are available from the NCI Genomic Data Commons
 > (https://portal.gdc.cancer.gov). The analysis code and minimal derived dataset are available at
-> https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing, archived at Zenodo under DOI 10.5281/zenodo.24939210.
+> https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing, archived at Zenodo under DOI 10.5281/zenodo.25562453.

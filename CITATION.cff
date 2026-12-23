@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
   If you use this software or the minimal derived dataset in your research, please
-  cite the archived Zenodo record (DOI 10.5281/zenodo.24939210) and the accompanying
+  cite the archived Zenodo record (DOI 10.5281/zenodo.25562453) and the accompanying
   Frontiers in Oncology manuscript.
 title: >-
   Network Pharmacology and Computational Repurposing Identify Metabolic and Redox
@@ -42,7 +42,7 @@ keywords:
 license: MIT
 year: 2026
 repository-code: https://github.com/Peter-guo-zb/stk11-keap1-luad-repurposing
-doi: 10.5281/zenodo.24939210
+doi: 10.5281/zenodo.25562453
 # preferred-citation:
 #   type: article
 #   title: <manuscript title>
